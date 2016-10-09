@@ -1,1 +1,1 @@
-Welcome to the nikiB-T-MEDIA wiki!
+Welcome to the nikiBØT wiki!
