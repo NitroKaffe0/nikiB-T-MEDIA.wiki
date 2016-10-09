@@ -4,4 +4,4 @@ nikiBØT is a nickname for a smartphone nitro coffee beverage dispenser (NBD) th
 
 nikiBØT is a the chatbot interface installed on the NBD hardware. 
 
-Niki is more than a vending machine interface as the developers intend to produce a personality that has limited focus and conversations that engage the customer in a dialogue about nitro coffee and issues the audience may have an interest in. Primarily Niki is available as a virtual barista suggesting available selection and facilitating payment transaction.
+Niki is more than a vending machine interface as the developers intend to produce a personality that has limited focus and conversations that engage the customer in a dialogue about nitro coffee and issues the audience may have an interest in. Primarily Niki is available as a virtual barista facilitating available selection and  payment transaction.
